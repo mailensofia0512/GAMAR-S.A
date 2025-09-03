@@ -246,7 +246,7 @@ a {
   padding: 35px;
   background: #f0f0f0;
   border-radius: 10px;
-  box-shadow: 1px px 5px rgba(0, 0, 0, 0.1);
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
 }
 
 /* Imagen */
@@ -254,7 +254,7 @@ a {
   width: 500px;
   height: auto;
   border-radius: 6px;
-  box-shadow: #333 0 4px 6px
+  box-shadow: #333 0 4px 6px;
 }
 
 .bloque h2 {
@@ -431,49 +431,56 @@ body {
 
 
 /* Secciones */
-.seccion {padding:2rem 1rem;text-align:center;}
+.seccion {padding: 20px;text-align:center;}
 h2 {margin-bottom:1rem;color:#444;}
 
+header {
+  align-items: center;
+}
 .nav-buttons {
   list-style: none;
   display: flex;
+  justify-content: center;
   gap: 1rem;
+  flex-wrap: nowrap;
+  padding: 15px;
+}
+.nav-buttons li {
+  margin: 0;
+  align-content: c;
+  align-items: center;
 }
 
 .nav-buttons a {
+  text-align: center;
+  align-content: center;
+  white-space: inherit;
   color: #ddd;
   text-decoration: none;
   background: #555;
   padding: 0.5rem 1rem;
   border-radius: 20px;
   transition: 0.3s;
+  display: inline-block; 
 }
 
 .nav-buttons a:hover {
   background: #333;
 }
 
-/* Secciones certificados*/
-.seccion {
-  padding: 2rem 1rem;
-  text-align: center;
-}
-
-h2 {
-  margin-bottom: 1rem;
-  color: #444;
-}
 
 /* Carrusel 1 */
+#recorrido {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
 .carrusel-contenedor {
   position: relative;
   width: 100%;
   max-width: 900px;
-  margin: 40px auto;
+  margin: 10px auto;
   overflow: hidden;
-  border-radius: 12px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
-  background-color: #fff;
+  border-radius: 8px;
 }
 
 .carrusel {
@@ -554,10 +561,11 @@ h2 {
 /* carrusel 2 */
 .gallery {
   display: flex;
-  gap: 10px;
+  gap: 15px;
   flex-wrap: wrap;
 }
 .thumb {
+ 
   width: 150px;
   height: 100px;
   object-fit: cover;

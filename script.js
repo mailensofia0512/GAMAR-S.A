@@ -1,7 +1,7 @@
 /* Carrusel 1 */
 let indice = 0;
 const carrusel = document.getElementById("carrusel");
-const fotos = carrusel.children;
+const fotos = carrusel ? carrusel.children : [];
 const total = fotos.length;
 
 const indicadoresCont = document.getElementById("indicadores");
